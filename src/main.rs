@@ -2,6 +2,7 @@ mod utils;
 use std::env;
 
 mod day_01;
+mod day_02;
 
 fn main() {
     let args = env::args().collect::<Vec<_>>();
@@ -9,9 +10,8 @@ fn main() {
     let input = utils::get_input(day).expect("can't get input");
 
     match day {
-        1 => {
-            day_01::solve(input);
-        },
+        1 => day_01::solve(input),
+        2 => day_02::solve(input),
         _ => panic!("patience!")
     }
 }
