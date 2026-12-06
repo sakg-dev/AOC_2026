@@ -1,8 +1,12 @@
+#![allow(warnings)]
+
 mod utils;
 use std::env;
 
 mod day_01;
 mod day_02;
+
+#[warn(warnings)]
 mod day_03;
 
 fn main() {
