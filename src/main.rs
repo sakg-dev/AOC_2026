@@ -3,6 +3,7 @@ use std::env;
 
 mod day_01;
 mod day_02;
+mod day_03;
 
 fn main() {
     let args = env::args().collect::<Vec<_>>();
@@ -12,6 +13,7 @@ fn main() {
     match day {
         1 => day_01::solve(input),
         2 => day_02::solve(input),
+        3 => day_03::solve(input),
         _ => panic!("patience!")
     }
 }
